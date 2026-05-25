@@ -1,0 +1,33 @@
+name: thesis_project
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.3
+  http: ^1.2.0
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  fl_chart: ^0.68.0
+  flutter_localizations:
+    sdk: flutter
+  pdf: ^3.11.1
+  printing: ^5.13.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/login_bg.png
+    - lib/assets/tonas_logo.png

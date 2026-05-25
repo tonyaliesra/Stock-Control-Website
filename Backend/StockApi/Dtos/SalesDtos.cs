@@ -1,0 +1,52 @@
+namespace StockApi.Dtos;
+
+public record SalesCreateDto(
+    string OrderID,
+    DateTime OrderDate,
+    decimal UnitCost,
+    decimal Price,
+    int OrderQty,
+    decimal CostOfSales,
+    decimal Sales,
+    decimal Profit,
+    string Channel,
+    string PromotionName,
+    string ProductName,
+    string Manufacturer,
+    string ProductSubCategory,
+    int CategoryID,
+    int? CustomerID,
+    string Region,
+    string City,
+    string Country,
+    int ProductID,
+    bool PaymentReceived,
+    DateTime? PaymentDate,
+    string? PaymentType,
+    string? Note
+);
+
+public record SalesUpdateDto(
+    DateTime OrderDate,
+    decimal UnitCost,
+    decimal Price,
+    int OrderQty,
+    decimal CostOfSales,
+    decimal Sales,
+    decimal Profit,
+    string Channel,
+    string PromotionName,
+    string ProductName,
+    string Manufacturer,
+    string ProductSubCategory,
+    int CategoryID,
+    int? CustomerID,
+    string Region,
+    string City,
+    string Country,
+    int ProductID,
+    bool PaymentReceived,
+    DateTime? PaymentDate,
+    string? PaymentType,
+    string? Note
+);
